@@ -10,12 +10,11 @@ And this is becoming a serious crime in the modern era. Fraud is also becoming a
 The user interview and research we made led us to the conclusion that we could create an anti-fraud application.
 
 ## Milestone
+### Week 8 to Week 10
+[Conceptual design] _conducted by Yupeng Song_
 
-### Week 8
+### Week 10 to Week 12
 
-### Week 10
-
-### Week 12
 
 
 # Usertesting
