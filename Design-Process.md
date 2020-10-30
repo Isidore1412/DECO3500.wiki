@@ -10,6 +10,8 @@ And this is becoming a serious crime in the modern era. Fraud is also becoming a
 The user interview and research we made led us to the conclusion that we could create an anti-fraud application.
 
 ## Milestone
+### Week 6 to Week 8
+
 ### Week 8 to Week 10
 * [Conceptual design](https://github.com/Isidore1412/DECO3500/wiki/Conceptual-design-YS) _conducted by Yupeng Song_
 * [Paper prototype](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
