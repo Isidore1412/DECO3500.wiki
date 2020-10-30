@@ -20,11 +20,6 @@ The user interview and research we made led us to the conclusion that we could c
 * [User Testing](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
 * [High fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
 
-
-# Usertesting
-# Evaluation
-
-
 ## Week8 standup
 ##  Week10 standup
 
