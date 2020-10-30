@@ -9,6 +9,15 @@ And this is becoming a serious crime in the modern era. Fraud is also becoming a
 ## Solution
 The user interview and research we made led us to the conclusion that we could create an anti-fraud application.
 
+## Milestone
+
+### Week 8
+
+### Week 10
+
+### Week 12
+
+
 # Usertesting
 # Evaluation
 
