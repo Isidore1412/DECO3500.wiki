@@ -7,6 +7,8 @@ With the proliferation of smartphones and the internet in our society, online fr
 And this is becoming a serious crime in the modern era. Fraud is also becoming a serious crime. According to the incomplete statistics of the relevant departments, in China, the people's annual loss due to Internet fraud or telecommunication fraud is not less than 30 billion yuan, of which the amount of telecommunication fraud is nearly 20 billion yuan. After RESEARCH, I think this is mainly because the speed of knowledge has not kept up with the advancement of technology. More and more new scams are becoming active on the Internet, but people's knowledge of fraud has not increased accordingly. And in scams, the social of two people is very important. So in social & mobile computing, the appropriate technology can also be used to help solve the problem.
 
 # Solution
+The user interview and research we made led us to the conclusion that we could create an anti-fraud application.
+
 # Usertesting
 # Evaluation
 
