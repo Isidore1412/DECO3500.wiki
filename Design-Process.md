@@ -13,9 +13,12 @@ The user interview and research we made led us to the conclusion that we could c
 ### Week 8 to Week 10
 * [Conceptual design](https://github.com/Isidore1412/DECO3500/wiki/Conceptual-design-YS) _conducted by Yupeng Song_
 * [Paper prototype](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
+* [User testing](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
 
 ### Week 10 to Week 12
-
+* [Medium fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
+* [User Testing](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
+* [High fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
 
 
 # Usertesting
