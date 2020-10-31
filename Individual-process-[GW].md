@@ -28,8 +28,10 @@ Our target audience is mainly students and working adults. This is because this 
 * [Week10](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
 
 # Facing Problem
-* How to stop false information. If someone maliciously uploads fake information to fraud, then this app will help the criminal to complete the crime.
+* How to determine fake information. If someone maliciously uploads fake information to fraud, then this app will help the criminal to complete the crime.
 > Possible solution: use big data AI system to compare and detect the uploaded data to weed out fake information
+* Methods of establishing contact with the police.
+> Possible solution: A new system to connect the app to the police. The main purpose of the system should be to protect information security.
 
 
 
