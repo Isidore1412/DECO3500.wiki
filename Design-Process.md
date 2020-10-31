@@ -10,8 +10,3 @@ And this is becoming a serious crime in the modern era. Fraud is also becoming a
 The user interview and research we made led us to the conclusion that we could create an anti-fraud application.
 
 
-### [Week8 standup](https://github.com/Isidore1412/DECO3500/wiki/Week-8-stand-up-%5BGW%5D)
-
-### [Week10 standup](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
-
-
