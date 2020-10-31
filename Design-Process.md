@@ -9,20 +9,9 @@ And this is becoming a serious crime in the modern era. Fraud is also becoming a
 ## Solution
 The user interview and research we made led us to the conclusion that we could create an anti-fraud application.
 
-## Milestone
 
-### Week 8 to Week 10
-* [Conceptual design](https://github.com/Isidore1412/DECO3500/wiki/Conceptual-design-YS) _conducted by Yupeng Song_
-* [Paper prototype](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
-* [Paper prototype User testing](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-user-testing-YS) _conducted by Yupeng Song_
-* [Medium fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Medium-fidelity-prototype-YS) _conducted by Yupeng Song_
+### [Week8 standup](https://github.com/Isidore1412/DECO3500/wiki/Week-8-stand-up-%5BGW%5D)
 
-### Week 10 to Week 12
-* [User Testing](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
-* [High fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Final-prototype-YS) _conducted by Yupeng Song_
-
-## Week8 standup
-
-##  Week10 standup
+### [Week10 standup](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
 
 
