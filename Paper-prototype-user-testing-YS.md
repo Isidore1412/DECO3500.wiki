@@ -1,4 +1,4 @@
-The method adapted in this turn of evaluation is TAM, which means technology acceptance model.It is used to illustrate how well users accept and use this application. It goes from external variables to get the perceived usefulness and perceived ease of use from users. Based on this, users’ behavioral intention could be inferred and finally obtain actual system use. In this case, the questions are divided into four dimensions, presenting the four variables we focus on in the testing.
+The method adapted in this turn of evaluation is TAM, which means technology acceptance model.It is used to illustrate how well users accept and use this application. It goes from external variables to get the perceived usefulness and perceived ease of use from users. Based on this, users’ behavioral intention could be inferred and finally obtain actual system use. In this case, the questions are divided into four dimensions. A lower score means more disagree and the higher the more agree.
 
 |Dimension|Question|
 | :-----| :---- |
@@ -11,9 +11,9 @@ The method adapted in this turn of evaluation is TAM, which means technology acc
 | PEOU1 | Learning to use this system is easy for me |
 | PEOU2 | It is easy to use this system to recognize tele fraud |
 | PEOU3 | Overall, I believe this system is easy to use |
-| ATT1 | Overall, my attitude towards camera system is favorable |
-| ATT1 | Overall, my attitude towards camera system is favorable |
-| ATT1 | Overall, my attitude towards camera system is favorable |
-| ITO1 | I feel the design of camera is good among the game I've played |
-| ITO1 | I feel the design of camera is good among the game I've played |
-| ITO1 | I feel the design of camera is good among the game I've played |
+| ATT1 | In my opinion, it is desirable to use this system |
+| ATT2 | I think it is good for me to use this system |
+| ATT3 | Overall, my attitude towards this system is favorable |
+| ITO1 | I will use this sytem on a regular basis in the future |
+| ITO2 | I will frequently use this system in the future |
+| ITO3 | I will strongly recommand others to use this system |
