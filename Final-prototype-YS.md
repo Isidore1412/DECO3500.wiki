@@ -15,4 +15,37 @@ Even though the communication between users is the most important part in this a
 The slogan of this app is "You wanna be far from tele fraud, you like AntiFraudHub". This is also my target as the author of this app.
 
 ### Design details
-This app is designed 
+This app is designed under the location framework.
+
+![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/framework.png)
+### Backgroud
+The fact is that it is very hard to track down the criminal in tele fraud cases. Thus it would be more important to prevent the fraud. Usually it is hard for people to distinguish a tele fraud and even some of victims can not be aware after cheated. 
+
+### Motivations:
+My concept comes from life experiences. Even though there are many communities on the internet, there are few people talk aout tele fraud specially. If there is a community providing professional knowledge of tele fraud, it would be great for potential victims.
+
+### Aims:
+The app aims to provide the most professional community with a theme of tele fraud and help user to obtain the latsest information about tele fraud.
+
+### Outcomes:
+* users can increase their knowledge related to fraud as a result of using this application
+* users can easily distinguish a potential fraud after using this application
+
+### Target user
+people with low education level or little social experience
+
+### Where to deploy
+Google Play and Apple store
+
+
+
+# Stand up
+* [Week8](https://github.com/Isidore1412/DECO3500/wiki/Week-8-stand-up-%5BGW%5D)
+* [Week10](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
+
+## Reference:
+Mariam Saab, Nour Mohammed. (Spring, 2017). Internet Fraud, English 101- Section 1,
+https://www.academia.edu/32578969/Internet_Fraud_Internet_Fraud
+
+Seetharaman, A., Senthilvelmurugan, M.,&Periyanayagam, R.(2004). Anatomy of computer accounting frauds. Managerial Auditing Journal,19(8), 1055-1072.
+https://search.proquest.com/docview/274522936?accountid=158790
