@@ -18,6 +18,10 @@ I plan to test this by quizzing. Considering that the users won't like the exper
 ## Persona:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/Katrina.png)
 
+## Stand up
+* [Week8](https://github.com/Isidore1412/DECO3500/wiki/Week-8-stand-up-%5BGW%5D)
+* [Week10](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
+
 ### Reference:
 Mariam Saab, Nour Mohammed. (Spring, 2017). Internet Fraud, English 101- Section 1,
 https://www.academia.edu/32578969/Internet_Fraud_Internet_Fraud
