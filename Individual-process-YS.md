@@ -3,7 +3,7 @@
 * [Conceptual design](https://github.com/Isidore1412/DECO3500/wiki/Conceptual-design-YS) 
 * [Paper prototype](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) 
 * [Paper prototype User testing](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-user-testing-YS)
-* [Medium fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Medium-fidelity-prototype-YS) 
+* [Medium fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Medium-fidelity-prototype-user-testing) 
 * [User Testing](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) 
 * [Final prototype](https://github.com/Isidore1412/DECO3500/wiki/Final-prototype-YS)
 
