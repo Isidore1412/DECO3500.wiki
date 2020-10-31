@@ -1,1 +1,3 @@
-Welcome to the DECO3500 wiki!
+### Poster
+
+![Poster](https://imgur.com/4yac8Yq.png)
