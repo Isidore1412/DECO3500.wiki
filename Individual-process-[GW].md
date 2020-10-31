@@ -24,7 +24,7 @@ Our target audience is mainly students and working adults. This is because this 
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/sketches1.jpg)
 
 # Stand up
-* [Week8](https://github.com/Isidore1412/DECO3500/wiki/Week-8-stand-up-%5BGW%5D)
+* [Week8](https://github.com/Isidore1412/DECO3500/wiki/Week-8--stand-up-%5BGW%5D)
 * [Week10](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
 
 ## Reference:
