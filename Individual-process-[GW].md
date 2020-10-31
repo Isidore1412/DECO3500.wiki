@@ -1,7 +1,7 @@
 # Framework used:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/framework.png)
 
-By studying this framework, I learned how to work with a new technology in combination with a new design. Based on the framework, I chose to start my design by creating a design foundation that includes motivations, problem space, and core solutions.
+By studying this framework, I learned how to work with new technology in combination with a new design. Based on the framework, I chose to start my design by creating a design foundation that includes motivations, problem space, and core solutions.
 ### Motivations:
 My concept came from my own life experiences. Because there is not enough emphasis on the security of people's information in today's society, there are often information leaks. That's why we are often harassed by spam and phone calls. And in this environment, it's even more important for people to learn how to identify scams.
 ### Aims:
@@ -16,7 +16,7 @@ I plan to test this by quizzing. Considering that the users won't like the exper
 
 # Persona:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/Katrina.png)
-Our target audience is mainly students and working adults. This is because this group of people use social media and communication tools on a regular basis (e.g. Facebook, ins, email, etc.) and the platforms used for frauds are focused on these common tools.
+Our target audience is mainly students and working adults. This is because this group of people use social media and communication tools regularly (e.g. Facebook, ins, email, etc.) and the platforms used for frauds are focused on these common tools.
 
 ### How did you tackle this problem? 
 
@@ -26,6 +26,12 @@ Our target audience is mainly students and working adults. This is because this 
 # Stand up
 * [Week8](https://github.com/Isidore1412/DECO3500/wiki/Week-8--stand-up-%5BGW%5D)
 * [Week10](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
+
+# Facing Problem
+* How to stop false information. If someone maliciously uploads fake information to fraud, then this app will help the criminal to complete the crime.
+> Possible solution: use big data AI system to compare and detect the uploaded data to weed out fake information
+
+
 
 ## Reference:
 Mariam Saab, Nour Mohammed. (Spring, 2017). Internet Fraud, English 101- Section 1,
