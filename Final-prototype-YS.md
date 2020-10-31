@@ -39,9 +39,6 @@ Google Play and Apple store
 
 
 
-# Stand up
-* [Week8](https://github.com/Isidore1412/DECO3500/wiki/Week-8-stand-up-%5BGW%5D)
-* [Week10](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
 
 ## Reference:
 Mariam Saab, Nour Mohammed. (Spring, 2017). Internet Fraud, English 101- Section 1,
