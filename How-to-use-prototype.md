@@ -1,0 +1,1 @@
+Download the prototype folder and open index.html
