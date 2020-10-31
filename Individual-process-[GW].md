@@ -1,6 +1,7 @@
 Individual process GW
 ## Framework used:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/framework.png)
+
 ## Persona:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/Katrina.png)
 
