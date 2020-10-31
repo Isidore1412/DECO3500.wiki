@@ -1,5 +1,7 @@
 Individual process GW
 
+Persona:
+
 ### Reference:
 Mariam Saab, Nour Mohammed. (Spring, 2017). Internet Fraud, English 101- Section 1,
 https://www.academia.edu/32578969/Internet_Fraud_Internet_Fraud
