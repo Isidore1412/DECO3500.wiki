@@ -19,7 +19,7 @@ The user interview and research we made led us to the conclusion that we could c
 
 ### Week 10 to Week 12
 * [User Testing](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
-* [High fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Paper-prototype-YS) _conducted by Yupeng Song_
+* [High fidelity prototype](https://github.com/Isidore1412/DECO3500/wiki/Final-prototype-YS) _conducted by Yupeng Song_
 
 ## Week8 standup
 
