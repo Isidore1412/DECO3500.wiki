@@ -1,5 +1,5 @@
 Individual process GW
-## Framework used:
+# Framework used:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/framework.png)
 
 By studying this framework, I learned how to work with a new technology in combination with a new design. Based on the framework, I chose to start my design by creating a design foundation that includes motivations, problem space, and core solutions.
@@ -15,14 +15,14 @@ How will you measure if you have achieved what you set out to do?
 
 I plan to test this by quizzing. Considering that the users won't like the experience, I will consider using a fun quiz or an adversarial approach. (e.g., two users playing different roles for a simulation after learning a fraud case)
 
-## Persona:
+# Persona:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/Katrina.png)
 
-## Stand up
+# Stand up
 * [Week8](https://github.com/Isidore1412/DECO3500/wiki/Week-8-stand-up-%5BGW%5D)
 * [Week10](https://github.com/Isidore1412/DECO3500/wiki/Week-10-stand-up-%5BGW%5D)
 
-### Reference:
+## Reference:
 Mariam Saab, Nour Mohammed. (Spring, 2017). Internet Fraud, English 101- Section 1,
 https://www.academia.edu/32578969/Internet_Fraud_Internet_Fraud
 
