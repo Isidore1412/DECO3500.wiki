@@ -33,7 +33,9 @@ Our target audience is mainly students and working adults. This is because this 
 * Methods of establishing contact with the police.
 > Possible solution: A new system to connect the app to the police. The main purpose of the system should be to protect information security.
 
-
+# Prototype
+* [Low-Fidelity](https://github.com/Isidore1412/DECO3500/tree/master/Low%20Fidelity%20Prototype)
+* [Link to final prototype](https://www.modao.cc/app/dfd9cc3d189fc8eede196efaa0b5544913280512?simulator_type=device&sticky)
 
 ## Reference:
 Mariam Saab, Nour Mohammed. (Spring, 2017). Internet Fraud, English 101- Section 1,
