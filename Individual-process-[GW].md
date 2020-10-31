@@ -10,7 +10,9 @@ I have two goals. The first one is to help people learn about fraud and prevent 
 ### Outcomes:
 1. users can increase their knowledge related to fraud as a result of using the software
 2. users can find solutions in the software after experiencing a scam
+
 How will you measure if you have achieved what you set out to do?
+
 I plan to test this by quizzing. Considering that the users won't like the experience, I will consider using a fun quiz or an adversarial approach. (e.g., two users playing different roles for a simulation after learning a fraud case)
 
 ## Persona:
