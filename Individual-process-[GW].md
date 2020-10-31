@@ -1,6 +1,14 @@
 Individual process GW
 ## Framework used:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/framework.png)
+By studying this framework, I learned how to work with a new technology in combination with a new design. Based on the framework, I chose to start my design by creating a design foundation that includes motivations, problem space, and core solutions.
+### Motivations:
+My concept came from my own life experiences. Because there is not enough emphasis on the security of people's information in today's society, there are often information leaks. That's why we are often harassed by spam and phone calls. And in this environment, it's even more important for people to learn how to identify scams.
+### Aims:
+My goal is twofold, the first one is to help people learn about scams to prevent them. The second is to help people who have been victimized by scams to find solutions.
+### Outcomes:
+1. users can increase their knowledge related to fraud as a result of using the software
+2. users can find solutions in the software after experiencing a scam
 
 ## Persona:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/Katrina.png)
