@@ -7,5 +7,5 @@
 * [Yupeng Song's process](https://github.com/Isidore1412/DECO3500/wiki/Individual-process-YS)
 
 ## Guangzhao Wang's work
-* [process](https://github.com/Isidore1412/DECO3500/wiki/Individual-process-%5BGW%5D)
+* [Process](https://github.com/Isidore1412/DECO3500/wiki/Individual-process-%5BGW%5D)
 * [User tesing](https://github.com/Isidore1412/DECO3500/wiki/User-Testing-%5BGW%5D)
