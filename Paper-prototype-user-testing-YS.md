@@ -17,3 +17,23 @@ The method adapted in this turn of evaluation is TAM, which means technology acc
 | ITO1 | I will use this sytem on a regular basis in the future |
 | ITO2 | I will frequently use this system in the future |
 | ITO3 | I will strongly recommand others to use this system |
+
+In order to guarantee the application would address the target issue in a social way, an extra questionnaire is provided to get feedback if the application is social.
+
+|Dimension|Question|
+| :-----| :---- |
+| PU1 | I can get information about tele fraud from others quickly using this application |
+| PU2 | I can get information about tele fraud from others easily using this application |
+| PU3 | The system enhance my effectiveness in getting information about tele fraud from others |
+| PU4 | The system enhance my efficiency in get information about tele fraud from others |
+| PU5 | The system enhance me to make better decision when facing a similar tele fraud shared by others |
+| PU6 | Overall, I fond this system useful | 
+| PEOU1 | Learning to use this system is easy for me |
+| PEOU2 | It is easy to use this system to recognize tele fraud |
+| PEOU3 | Overall, I believe this system is easy to use |
+| ATT1 | In my opinion, it is desirable to use this system |
+| ATT2 | I think it is good for me to use this system |
+| ATT3 | Overall, my attitude towards this system is favorable |
+| ITO1 | I will use this sytem on a regular basis in the future |
+| ITO2 | I will frequently use this system in the future |
+| ITO3 | I will strongly recommand others to use this system |
