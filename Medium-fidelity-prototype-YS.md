@@ -1,3 +1,5 @@
-Medium fidelity prototype has established the general shape of this application.
+Medium fidelity prototype has established the basic shape of this application. In medium fidelity prototype, the application is consisted of two main pages. The greatest difference with paper prototype is the design of communication between users.
 
-![Medium fidelity 1](https://imgur.com/0JQnJep.png)![Medium fidelity 2](https://imgur.com/E6aZ5aY.png)![Medium fidelity 3](https://imgur.com/E6aZ5aY.png)
+<img src="https://imgur.com/9TVTSnr.png" width="250px">
+<img src="https://imgur.com/l8Tk1yw.png" width="250px">
+<img src="https://imgur.com/3vW5yYW.png" width="250px">
