@@ -13,4 +13,7 @@ The method adapted in this turn of evaluation is TAM, which means technology acc
 | PEOU3 | Overall, I believe this system is easy to use |
 | ATT1 | Overall, my attitude towards camera system is favorable |
 | ATT1 | Overall, my attitude towards camera system is favorable |
+| ATT1 | Overall, my attitude towards camera system is favorable |
+| ITO1 | I feel the design of camera is good among the game I've played |
+| ITO1 | I feel the design of camera is good among the game I've played |
 | ITO1 | I feel the design of camera is good among the game I've played |
