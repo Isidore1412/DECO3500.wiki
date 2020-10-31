@@ -37,3 +37,14 @@ In order to guarantee the application would address the target issue in a social
 | ITO1 | I will use this sytem on a regular basis in the future |
 | ITO2 | I will frequently use this system in the future |
 | ITO3 | I will strongly recommand others to use this system |
+
+### Result 
+The results of two questionnaire is shown below. Overall, users' attitude towards this system is favorable but they don't think this application address the target issue in a social way. The feedback is that the sharing between community members may not be helpful enough as they may be amateurish. What's more, the community may become a new tool for fraud without guidance.
+
+* Questionnaire 1
+
+![TAM 1](https://imgur.com/NYcdupG.png)
+
+* Questionnaire 2
+
+![TAM 2](https://imgur.com/F0hE40h.png)
