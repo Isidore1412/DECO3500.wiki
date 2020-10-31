@@ -16,6 +16,7 @@ I plan to test this by quizzing. Considering that the users won't like the exper
 
 # Persona:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/Katrina.png)
+Our target audience is mainly students and working adults. This is because this group of people use social media and communication tools on a regular basis (e.g. Facebook, ins, email, etc.) and the platforms used for frauds are focused on these common tools.
 
 ### How did you tackle this problem? 
 
