@@ -17,7 +17,8 @@ I plan to test this by quizzing. Considering that the users won't like the exper
 # Persona:
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/Katrina.png)
 
-### How did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+### How did you tackle this problem? 
+
 
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/sketches1.jpg)
 
