@@ -1,4 +1,4 @@
-The method adapted in this turn of evaluation is TAM, which means technology acceptance model.It is used to illustrate how well users accept and use this application. It goes from external variables to get the perceived usefulness and perceived ease of use from users. Based on this, users’ behavioral intention could be inferred and finally obtain actual system use. In this case, the questions are divided into four dimensions. A lower score means more disagree and the higher the more agree.
+The method adapted in this turn of evaluation is TAM, which means technology acceptance model.It is used to illustrate how well users accept and use this application. It goes from external variables to get the perceived usefulness and perceived ease of use from users. Based on this, users’ behavioral intention could be inferred and finally obtain actual system use. In this case, the questions are divided into four dimensions. Candidates will give a score to each question, from 1 to 4. A lower score means more disagree and the higher the more agree.
 
 |Dimension|Question|
 | :-----| :---- |
