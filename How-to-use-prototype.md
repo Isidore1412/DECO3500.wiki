@@ -7,5 +7,11 @@
 Since our prototype does not have a registration and login system installed, we can leave it blank and login directly.
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/prototype1.png)
 ![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/prototype2.png)
+
 The text should be pre-programmed 0747999999.
+
+![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/prototype3.png)
+
+![](https://github.com/Isidore1412/DECO3500/blob/master/wiki%20image/prototype4.png)
+
 
